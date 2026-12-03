@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./tooltip.component-Cc4ai080.js";function r(){return(r=e((()=>{t(),n.define(`syn-tooltip`)})))()}export{r as t};

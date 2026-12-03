@@ -4,6 +4,10 @@ Human-facing HTML page: /knowledge/changelog/tokens
 
 # Changelog
 
+## 3.34.0
+
+No changes in this release.
+
 ## 3.33.2
 
 ### Patch Changes
